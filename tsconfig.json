@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["DOM", "ES2017"],
+    "outFile": "main.js",
+    "strict": true
+  },
+  "files": ["main.ts"]
+}
+//npm init
+//npm i  --save-dev typescript
+//npx tsc
